@@ -3,17 +3,25 @@
   "data": {
     "has_update": true,
     "is_force": false,
-    "latest_version": "2.4.2",
-    "latest_build_number": 1326102019,
+    "latest_version": "2.6.0",
+    "latest_build_number": 1326121000,
     "contents": {
       "en": {
         "title": "New Version Avail",
         "description": "Improve the experience, please upgrade to the latest version as soon as possible",
         "items": [
           "New Features",
-          "1. Snapmaker Space support — a dedicated model site for U1, where you can discover more 3D models.",
+          "1. Added Skip Parts feature.",
+          "2. Added Print Preferences feature.",
+          "3. Added points-based activities.",
+          "4. Added Creator, Remix, and Official Account badges to model details.",
+          "5. Added new languages for part of the App texts: Traditional Chinese (Taiwan, China), French, German, and Russian.",
+          "Improvements",
+          "1. Optimized the interaction flow for initiating a print and for Device page controls.",
+          "2. Optimized model sharing: support generating share images.",
+          "3. Supported editing previously-rated content.",
           "Bug Fixes",
-          "1. Fixed other known issues and improved app stability."
+          "1. Fixed some UI compatibility issues."
         ]
       },
       "zh": {
@@ -21,9 +29,17 @@
         "description": "优化整体体验，请尽快升级最新版本",
         "items": [
           "新增项",
-          "1. Snapmaker Space 支持——U1 的专属模型站点，在这里可以发现更多 3D 模型。",
+          "1. 新增跳过零件功能",
+          "2. 新增打印偏好设置",
+          "3. 新增积分活动",
+          "4. 模型详情展示新增配置作者、二创标识、官方账号标识",
+          "5. APP部分文案支持新语言：繁体中文（中国台湾）、法语、德语、俄语",
+          "优化项",
+          "1. 发起打印模型 & 设备页控制交互优化",
+          "2. 模型分享优化：支持生成分享图",
+          "3. 支持编辑已评分内容",
           "修复项",
-          "1. 修复其他已知问题，提升 APP 使用稳定性。"
+          "1. 修复部分UI兼容问题"
         ]
       }
     },
